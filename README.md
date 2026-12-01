@@ -21,7 +21,7 @@ A modern personal profile card application developed using Flutter and Dart.
 See `profile-card.png` in this repository.
 
 ## Developer
-Dharani Jothi
+Dharani J
 
 ## Internship
 InternCircle – App Development Project 01
